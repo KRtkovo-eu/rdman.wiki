@@ -10,16 +10,16 @@ sources.rdman
     Laptop;127.0.0.1;3389;False;False;1024;768;MacOS;unknown system;Node description
 
 Database file containes fields:
-1. nodeName
-1. nodeIP
-1. nodePort
-1. nodeFullscreen
-1. nodeMultimon
-1. nodeWidth
-1. nodeHeight
-1. nodeSystem
-1. nodeSystemVersion
-1. nodeDescription
-1. nodeConnectOver
-1. nodeViewerPath
-1. nodeViewerArgs
+* nodeName
+* nodeIP
+* nodePort
+* nodeFullscreen
+* nodeMultimon
+* nodeWidth
+* nodeHeight
+* nodeSystem
+* nodeSystemVersion
+* nodeDescription
+* nodeConnectOver
+* nodeViewerPath
+* nodeViewerArgs
