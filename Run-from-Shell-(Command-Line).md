@@ -1,1 +1,1 @@
-Remote Desktop Manager can be run from shell with 1 parameter - path to [database file](https://github.com/KRtkovo-eu/rdman/wiki/Database-file). Sources will be loaded firstly from shell, then from app settings else from default path.
+Remote Desktop Manager can be run from shell with 1 parameter - path to [database file](wiki/Database-file). Sources will be loaded firstly from shell, then from app settings else from default path.
