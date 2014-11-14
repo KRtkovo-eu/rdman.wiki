@@ -9,3 +9,18 @@ sources.rdman
     Tablet;127.0.0.1;3389;False;False;1024;768;Android;unknown system;Node description
     Laptop;127.0.0.1;3389;False;False;1024;768;MacOS;unknown system;Node description
 
+Database file containes fields:
+* nodeName
+* nodeIP
+* nodePort
+* nodeFullscreen
+* nodeMultimon
+* nodeWidth
+* nodeHeight
+* nodeSystem
+* nodeSystemVersion
+* nodeDescription
+* nodeConnectOver
+* nodeViewerPath
+* nodeViewerArgs
+
