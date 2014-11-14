@@ -11,15 +11,15 @@ sources.rdman
 
 Database file containes fields:
 1. nodeName
-2. nodeIP
-3. nodePort
-4. nodeFullscreen
-5. nodeMultimon
-6. nodeWidth
-7. nodeHeight
-8. nodeSystem
-9. nodeSystemVersion
-10. nodeDescription
-11. nodeConnectOver
-12. nodeViewerPath
-13. nodeViewerArgs
+1. nodeIP
+1. nodePort
+1. nodeFullscreen
+1. nodeMultimon
+1. nodeWidth
+1. nodeHeight
+1. nodeSystem
+1. nodeSystemVersion
+1. nodeDescription
+1. nodeConnectOver
+1. nodeViewerPath
+1. nodeViewerArgs
