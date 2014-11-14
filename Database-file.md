@@ -22,4 +22,3 @@ Database file containes fields:
 * nodeDescription
 * nodeConnectOver
 * nodeViewerPath
-* nodeViewerArgs
