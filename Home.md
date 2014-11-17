@@ -3,7 +3,7 @@ Remote Desktop Manager
 
 Remote Desktop Manager (RDMan) is simple controller for Windows Remote Desktop Connection client (mstsc.exe) which helps you with storing many of remote nodes at one place and recognizable by image and name.
 
-![rdman_0 5](¨https://github.com/KRtkovo-eu/rdman/blob/master/rdman_0.5.png)
+![rdman_0 5](https://github.com/KRtkovo-eu/rdman/blob/master/rdman_0.5.png)
 
 * RDMan stores datas in semicolon separated csv database file.
 * RDMan is portable - without installation.
